@@ -1,0 +1,15 @@
+Ring Spark（指间闪念）
+
+This application is com.ringspark.app. Its source is licensed under the Mozilla Public License 2.0.
+It is derived from OpenZilo Connect:
+https://github.com/ziloai/OpenZilo-Connect
+
+libopenzilo-android 0.2.1 is licensed under the Mozilla Public License 2.0:
+https://central.sonatype.com/artifact/com.openzilo/libopenzilo-android
+https://github.com/ziloai/libopenzilo
+
+miuix is licensed under the Apache License 2.0:
+https://github.com/compose-miuix-ui/miuix
+
+sherpa-onnx 2.0.1 is fetched at build time and licensed under the Apache License 2.0.
+See sherpa-onnx.txt. SenseVoice weights are downloaded by the app from ModelScope and are not in the APK.

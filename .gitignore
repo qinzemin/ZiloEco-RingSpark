@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+*.jks
+*.keystore
+*.pem
+captures/
+/vendor/miuix/
+/vendor/libopenzilo/
+/vendor/sherpa-onnx-*.aar
+**/target/
+__pycache__/
+.env
+.env.*
+credentials-salt
+**/credentials.enc

@@ -1,0 +1,9 @@
+sherpa-onnx
+https://github.com/k2-fsa/sherpa-onnx
+
+The Android runtime (sherpa-onnx 2.0.1) is fetched at build time and is not committed to this repository.
+It is licensed under the Apache License, Version 2.0. A copy of that license is in Apache-2.0.txt.
+
+SenseVoice weights are downloaded by the app after installation and are not bundled in the APK.
+Download host: https://www.modelscope.cn/models/WEAAEW/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17
+The files match Hugging Face revision 2365baeacb507f821a0c8120fcee3d484dba7a07.
